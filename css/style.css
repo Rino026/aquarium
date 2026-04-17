@@ -1,0 +1,754 @@
+@import url('https://fonts.googleapis.com/css2?family=Exo+2:ital,wght@0,100..900;1,100..900&family=Zen+Maru+Gothic:wght@400;700&display=swap');
+
+/* すべてのページに適応される設定 */
+html{
+  font-size: 16px;
+  font-family: "Zen Maru Gothic", serif;
+  font-weight: 400;
+  font-style: normal;
+}
+* {
+  box-sizing: border-box;
+}
+body {
+  margin: 0 0 0 0;
+  overflow-x: hidden;
+}
+p,li,td {
+  line-height: 1.6;
+}
+
+a:link {
+  color: #666;
+  text-decoration: none;
+}
+a:visited {
+  color: #666;
+  text-decoration: none;
+}
+a:hover {
+  color: #fffb00;
+  text-decoration: none;
+}
+a:active {
+  color: #fffb00;
+  text-decoration: none;
+}
+p {
+  color: #666;
+  
+}
+h1 {
+  color: #666;
+  
+}
+h2 {
+  color: #666;
+}
+/* 背景 */
+.bg_pattern {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+    background-color: #ffe9a7;
+    opacity: 0.4;
+    z-index: -1;
+}
+.Diagonal_v2 {
+    background: repeating-linear-gradient( -45deg, #ffd207, #ffd207 20px, #f8f8f8 20px, #f8f8f8 70px );
+}
+/* すべてのページに適応される ヒーロー */
+.hero {
+  background-repeat: no-repeat;
+  text-align: center;
+  background-size: cover;
+  font-size: 2.5rem;
+  color: #ffffff;
+  margin: 0 auto 15px auto;
+}
+.index {
+  padding: 320px 0;
+  background-image: url(../img/top.jpg);
+}
+@keyframes anim1 {
+  0% {
+    right: -50%;
+  }
+  100% {
+    right: 100%;
+  }
+}
+@keyframes anim2 {
+  0% {
+    right: -10%;
+  }
+  100% {
+    right: 100%;
+  }
+}
+
+  @keyframes anim3 {
+    0% {
+      right: -20%;
+    }
+    100% {
+      right: 100%;
+    }
+}
+@keyframes anim4 {
+  0% {
+    left: -30%;
+  }
+  100% {
+    left: 100%;
+  }
+}
+.anime1 {
+  position: absolute;
+  right: 0%;
+  bottom: 16%;
+  width: 600px;
+  animation: anim1 30s linear 1s infinite;
+}
+.anime1 img {
+  width: 100%;
+}
+
+.anime2 {
+  position: absolute;
+  right: 0%;
+  bottom: 60%;
+  width: 200px;
+  animation: anim2 30s ease 1s infinite;
+}
+.anime2 img {
+  width: 100%;
+}
+
+.anime3 {
+  position: absolute;
+  right: 0%;
+  bottom: 20%;
+  width: 300px;
+  animation: anim3 30s ease-out 1s infinite;
+}
+.anime3 img {
+  width: 100%;
+}
+
+.anime4 {
+  position: absolute;
+  left: 0%;
+  bottom: 70%;
+  width: 300px;
+  animation: anim4 30s ease-in 1s infinite;
+}
+.anime4 img {
+  width: 100%;
+}
+/* すべてのページに適応される メイン */
+
+main {
+  margin: 20px auto 50px auto;
+  max-width: 1000px;
+}
+
+/* すべてのページに適応される ヘッダー */
+.rogo {
+  margin: 20px 0 0 20px;
+  font-size: 2.0rem;
+  text-align: left;
+  position: fixed;
+
+  font-family: "Exo 2", serif;
+  font-optical-sizing: auto;
+  font-style: normal;
+}
+
+.rogo a:visited {
+  color: #040e99;
+  text-decoration: none;
+}
+.rogo a:hover {
+  color: #666;
+  text-decoration: none;
+}
+header {
+  width: 1000px;
+  height: 70px;
+}
+/* ハンバーガーメニュー　*/
+  #nav-toggle {
+    position: fixed;
+    top: 25px;
+    right: 25px;
+    height: 32px;
+    cursor: pointer;
+    
+    > div {
+      position: relative;
+      width: 36px;
+    }
+    span {
+      width: 100%;
+      height: 2px;
+      left: 0;
+      display: block;
+      background: #333;
+      position: absolute;
+      transition: transform .6s ease-in-out, top .5s ease;
+      
+      &:nth-child(1) {
+        top: 0;
+      }
+      &:nth-child(2) {
+        top: 14px;
+      }
+      &:nth-child(3) {
+        top: 28px;
+      }
+    }
+  
+    &:hover span:nth-child(1) {
+      top: 4px;
+    }
+    &:hover span:nth-child(3) {
+      top: 23px;
+    }
+  }
+  
+  .open {
+
+    #nav-toggle span {
+      background: #fff;
+      
+      &:nth-child(1) {
+        top: 15px;
+        transform: rotate(45deg);
+      }
+      
+      &:nth-child(2) {
+        top: 15px;
+        width: 0;
+        left: 50%;
+      }
+      &:nth-child(3) {
+        top: 15px;
+        transform: rotate(-45deg);
+      }
+    }
+  }
+  
+  /* z-index */
+  #nav-toggle {
+    z-index: 1000;
+  }
+  #container {
+    z-index: 900;
+  }
+  
+  #gloval-nav {
+    background: #06305096;
+    color: #fff;
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    z-index: 990;
+    text-align: center;
+    display: flex;
+    visibility: hidden;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    font-size: 29px;
+    opacity: 0;
+    transition: opacity .6s ease, visibility .6s ease;
+  }
+  
+  
+  #gloval-nav {
+    a {
+      font-size: 2.0rem;
+      display: block;
+      color: #fff;
+      text-decoration: none;
+      padding: 10px 0;
+      transition: color .6s ease;
+      
+      &:hover {
+        color: #fffb00;
+      }
+    }
+    
+    ul {
+      list-style: none;
+      
+      li {
+        opacity: 0;
+        transform: translateX(200px);
+        transition:  transform .6s ease, opacity .2s ease;
+  
+        &:nth-child(2) {
+          transition-delay: .15s;
+        }
+        &:nth-child(3) {
+          transition-delay: .3s;
+        }
+        &:nth-child(4) {
+          transition-delay: .45s;
+        }
+        &:nth-child(5) {
+          transition-delay: .6s;
+        }
+        &:nth-child(6) {
+          transition-delay: .75s;
+        }
+        &:nth-child(7) {
+          transition-delay: .9s;
+        }
+      }
+    }
+  }
+  
+  /* open */
+  .open {
+    overflow: hidden;
+    
+    #gloval-nav {
+      visibility: visible;
+      opacity: 1;
+    }
+  
+    #gloval-nav li {
+      opacity: 1;
+      transform: translateX(0);
+      transition:  transform 1s ease, opacity .9s ease;
+    }
+  }
+
+/* topボタン */
+
+#fixedTop {
+	right: 10px;
+	bottom: 10px;
+	width: 50px;
+	height: 50px;
+	line-height: 45px;
+	color: #fff;
+	font-size: 20px;
+	text-align: center;
+	display: none;
+	background: #ffe44d;
+	position: fixed;
+	z-index: 9999;
+	border-radius: 100px;
+}
+
+#fixedTop:hover {
+	-webkit-transition: all 0.3s;
+	-moz-transition: all 0.3s;
+	transition: all 0.3s;
+	opacity: 0.7;
+}
+
+/* すべてのページに適応される フッター */
+
+footer {
+  background-color: skyblue;
+  color: #ffffff;
+  padding: 2px 0 10px 0;
+}
+
+.footer-list {
+  list-style-type: none;
+  justify-content: center;
+  gap: 20px;
+  display: flex;
+}
+
+.footer a:visited {
+  color: #666;
+  text-decoration: none;
+}
+.footer a:hover {
+  color: #fffb00;
+  text-decoration: none;
+}
+
+.copyright {
+  text-align: center;
+  line-height: 40px;
+}
+
+/* index */
+
+/* ヘッダー */
+.rogo1 {
+  margin: 20px 0 0 20px;
+  font-size: 2.0rem;
+  text-align: left;
+  position: fixed;
+
+  font-family: "Exo 2", serif;
+  font-optical-sizing: auto;
+  font-style: normal;
+}
+
+.rogo1 a:visited {
+  color: #040e99;
+  text-decoration: none;
+}
+.rogo1 a:hover {
+  color: #666;
+  text-decoration: none;
+}
+.header {
+  width: 0;
+  height: 0;
+}
+/* 情報 */
+
+.float {
+  background-color:  skyblue;
+  float:inline-start;
+  margin: 0 70px 50px;
+  padding: 0 30px;
+  text-align: center; 
+  border-radius: 100px;
+}
+
+.float p {
+  font-size: 1.0em;
+}
+.float strong {
+  font-size: 1.3rem;
+
+}
+.float a:visited {
+  color: #666;
+  text-decoration: none;
+}
+.float a:hover {
+  color: #fffb00;
+  text-decoration: none;
+}
+
+.taitor1 {
+  text-align: center;
+  padding-top: 30px;
+}
+.taitor {
+  text-align: center;
+}
+
+.picks {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 68px;
+    margin: 40px auto 80px auto;
+  }
+.pick {
+    border-radius: 20px;
+    text-align: left;
+    background: skyblue;
+    width: 287px;
+    height: 275px;
+    padding: 10px;
+  }
+
+.pick img {
+    border-radius: 10px;
+  }
+.pick a:hover {
+    opacity: 0.5;
+    transition: 0.3s;
+  }
+
+  /* 施設情報 */
+
+  .aqua {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    row-gap: 20px;
+    column-gap: 77px;
+    margin: 40px auto 80px auto;
+  }
+
+  .aqua p {
+    text-align: center;
+  }
+
+  .aqua strong {
+    font-size: 1.2rem;
+  }
+
+  .aqua img {
+    border-radius: 150px;
+  }
+  .aqua a:hover {
+    opacity: 0.5;
+    transition: 0.3s;
+  }
+
+  
+   /* アクアリスについて */
+   .boxs {
+    text-align: left;
+    margin: 50px auto 80px auto;
+  }
+  .boxs-img,
+.boxs-text {
+  display: inline-block;
+  vertical-align: top;
+}
+.boxs-text {
+  margin-left: 100px;
+  font-size: 1.3rem;
+}
+.boxs-img img {
+  border-radius: 20px;
+  margin-left: 10px;
+}
+
+/* ボタン */
+*,
+*:before,
+*:after {
+  -webkit-box-sizing: inherit;
+  box-sizing: inherit;
+}
+
+html {
+  -webkit-box-sizing: border-box;
+  box-sizing: border-box;
+}
+
+.btn,
+a.btn,
+button.btn {
+  font-size: 62.5%;
+  
+  font-weight: 700;
+  line-height: 1.5;
+  position: relative;
+  display: inline-block;
+  padding: 1rem 4rem;
+  cursor: pointer;
+  -webkit-user-select: none;
+  -moz-user-select: none;
+  -ms-user-select: none;
+  user-select: none;
+  -webkit-transition: all 0.3s;
+  transition: all 0.3s;
+  text-align: center;
+  vertical-align: middle;
+  text-decoration: none;
+  letter-spacing: 0.1em;
+  color: #212529;
+  border-radius: 0.5rem;
+}
+
+a.btn-malformation {
+  font-size: 2rem;
+
+  padding: 2rem 3rem;
+
+  color: #fff;
+  border-radius: 100% 80px / 80px 100%;
+  background-color: #eb6100;
+}
+
+a.btn-malformation:hover {
+  color: #fff;
+  border-radius: 60% 80% / 100% 80%;
+}
+
+a.btn-malformation {
+  font-size: 1rem;
+
+  padding: 2rem 3rem;
+
+  color: #fff;
+  border-radius: 100% 80px / 80px 100%;
+}
+
+a.btn-malformation:hover {
+  color: #fff;
+  border-radius: 60% 80% / 100% 80%;
+}
+
+.btn-malformation--pastel {
+  background: #6762ff;
+  background: -webkit-linear-gradient(-45deg, #4dc2fd 40%, #4dc2fd 100%);
+  background: -webkit-linear-gradient(315deg, #4dc2fd 40%, #4dc2fd 100%);
+  background: linear-gradient(135deg, #4dc2fd 40%, #6762ff 100%);
+  -webkit-box-shadow: 30px 10px 0 #6762ff;
+  box-shadow: 30px 10px 0 #6762ff;
+
+  filter: progid:DXImageTransform.Microsoft.gradient(startColorstr='#4dc2fd', endColorstr='#6762ff', GradientType=1);
+  margin-top: 20px;
+}
+
+
+/* SNS */
+
+.instagram-post iframe {
+  margin-left: auto !important;
+  margin-right: auto !important;
+}
+.taitor2 {
+  padding-bottom: 30px;
+  text-align: center;
+}
+.taitor3 {
+  text-align: center;
+  font-size: 1.3rem;
+}
+.sns ul {
+  text-align: center;
+ }
+ 
+.sns li {
+  display: inline;
+  padding-right: 40px;
+  margin: 0;
+ }
+
+.sns a:hover {
+  opacity: 0.5;
+  transition: 0.3s;
+}
+/* 生き物 */
+
+#slide1 {
+  width:690px;
+  height:500px;
+  margin:0 auto;
+  position:relative;
+  }
+  #slide1 img {
+  position:absolute;
+  left:0;
+  top:0;
+  border-radius: 40% 50% 40% 60%/50% 40% 50% 60%;
+  }
+
+  #slide2 {
+    width:690px;
+    height:500px;
+    margin:0 auto;
+    position:relative;
+    }
+    #slide2 img {
+    position:absolute;
+    left:0;
+    top:0;
+    border-radius: 50% 40% 60% 50%/40% 50% 50% 60%;
+    }
+
+.syoukai {
+  text-align: center;
+}
+h1.haken {
+  text-align: center;
+  margin: 30px auto 0 auto;
+  color: skyblue;
+}
+p.haken {
+  text-align: center;
+  margin: 0 auto 70px auto;
+}
+h2.syoukai{
+  margin: 40px auto 0 auto;
+}
+p.syoukai {
+  color: skyblue;
+  margin: 0;
+}
+p.takisuto {
+  text-align: center;
+  margin: 20px auto 90px auto;
+}
+
+.next ul {
+  text-align: center;
+ }
+ 
+.next li {
+  display: inline;
+  padding-right: 40px;
+  margin: 0;
+ }
+
+.next a:hover {
+  opacity: 0.5;
+  transition: 0.3s;
+}
+/* コンタクト */
+
+form {
+  margin: 50px auto;
+  max-width: 640px;
+  text-align: center;
+}
+input[type="text"], textarea {
+  padding: 6px;
+  width: 80%;
+  font-size: 1rem;
+  border-radius: 10px;
+}
+textarea {
+  height: 140px;
+}
+
+.button10 {
+  display: inline-block;
+  background: linear-gradient(to right, #bef3ff 0%, #77b0ff 45%, #3a65ff 100%);
+  background-size: 200% auto;  
+  color: #fff;
+  border-radius: 100px;
+  padding: 10px 30px;
+  text-decoration: none;
+  font-size: 1em;
+  transition: .5s;
+}
+.button10:hover {
+  color: #fff;
+  background-position: right center;
+}
+
+.you {
+  font-size: 3.0rem;
+  text-align: center;
+  color: skyblue;
+  margin: 290px auto;
+}
+/* モバイル対応 */
+
+@media (max-width: 767px) {
+
+  .float {
+    margin: 0 36px;
+  }
+}
+
+@media(max-width: 500px) {
+  .float {
+    margin: 0 15px;
+    padding: 0 12px;
+  }
+  .float p {
+    font-size: 1.0em;
+  }
+  .float strong {
+    font-size: 1.0rem;
+  }
+  .footer-list {
+    padding-right: 30px;
+    gap: 10px;
+  }
+}

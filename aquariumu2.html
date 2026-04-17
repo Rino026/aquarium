@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>水中の発見</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js" integrity="sha256-/JqT3SQfawRcv/BIHPThkBvs0OEvtFFmqPF/lYI/Cxo=" crossorigin="anonymous"></script>
+
+  <script>
+   $(function() {
+            (function($) {
+    $(function () {
+      $('#nav-toggle').on('click', function() {
+        $('body').toggleClass('open');
+      });
+    });
+})(jQuery);
+
+$('#gloval-nav a[href]').on('click', function(event) {
+    $('#nav-toggle').trigger('click');
+});
+
+var showTop = 100;
+
+	$('body').append('<a href="javascript:void(0);" id="fixedTop">▲</a>');
+	var fixedTop = $('#fixedTop');
+	fixedTop.on('click',function(){
+		$('html,body').animate({scrollTop:'0'},500);
+	});
+	var showTop = 100;
+
+	$('body').append('<a href="javascript:void(0);" id="fixedTop">▲</a>');
+	var fixedTop = $('#fixedTop');
+	fixedTop.on('click',function(){
+		$('html,body').animate({scrollTop:'0'},500);
+	});
+  
+	$(window).on('load scroll resize',function(){
+		if($(window).scrollTop() >= showTop){
+			fixedTop.fadeIn('normal');
+		} else if($(window).scrollTop() < showTop){
+			fixedTop.fadeOut('normal');
+		}
+	});
+
+    var $width =690; // 横幅
+var $height =500; // 高さ
+var $interval = 3000; // 切り替わりの間隔（ミリ秒）
+var $fade_speed = 1000; // フェード処理の早さ（ミリ秒）
+$("#slide1 ul li").css({"position":"relative","overflow":"hidden","width":$width,"height":$height});
+$("#slide1 ul li").hide().css({"position":"absolute","top":0,"left":0});
+$("#slide1 ul li:first").addClass("active").show();
+setInterval(function(){
+var $active = $("#slide1 ul li.active");
+var $next = $active.next("li").length?$active.next("li"):$("#slide1 ul li:first");
+$active.fadeOut($fade_speed).removeClass("active");
+$next.fadeIn($fade_speed).addClass("active");
+},$interval);
+
+var $width =690; // 横幅
+var $height =500; // 高さ
+var $interval = 2000; // 切り替わりの間隔（ミリ秒）
+var $fade_speed = 1000; // フェード処理の早さ（ミリ秒）
+$("#slide2 ul li").css({"position":"relative","overflow":"hidden","width":$width,"height":$height});
+$("#slide2 ul li").hide().css({"position":"absolute","top":0,"left":0});
+$("#slide2 ul li:first").addClass("active").show();
+setInterval(function(){
+var $active = $("#slide2 ul li.active");
+var $next = $active.next("li").length?$active.next("li"):$("#slide2 ul li:first");
+$active.fadeOut($fade_speed).removeClass("active");
+$next.fadeIn($fade_speed).addClass("active");
+},$interval);
+
+});
+
+  </script>
+  <div class="bg_pattern Diagonal_v2"></div>
+
+</head>
+<body id="top">
+<!-- ヘッダー -->
+<header>
+  <div class="rogo">
+  <a href="index.html">Aquaris Yokohama</a>
+  </div>
+  
+    <div id="nav-toggle">
+      <div>
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+    </div>
+      
+    <!-- ハンバーガー -->
+    <div id="gloval-nav">
+      <nav>
+        <ul>
+          <li><a href="index.html">HOME</a></li>
+          <li><a href="index.html#con1">PICK UP</a></li>
+          <li><a href="index.html#con2">AQUARIUM</a></li>
+          <li><a href="index.html#con3">ABOUT</a></li>
+          <li><a href="contact.html">CONTACT</a></li>
+        </ul>
+      </nav>
+    </div>
+</header>
+
+<main>
+
+<h1 class="haken">水中の発見</h1>
+<p class="haken">１階エリア</p>
+<div class="mizu">
+    <div id="slide1">
+        <ul>
+        <li><img src="img/kura1.png" alt=""></a></li>
+        <li><img src="img/kura2.png" alt=""></a></li>
+        </ul>
+    </div>
+<h2 class="syoukai">ミズクラゲ</h2>
+<p class="syoukai">無脊椎動物</p>
+
+<p class="takisuto">世界中の海岸部に観察する透明な体を持つクラゲです。<br>傘の直径は約15～30cmで、放射状に広がる4つの生殖腺が特徴です。<br>成長とともに美しい浮遊姿を見せます。</p>
+</div>
+
+<div class="jell">
+    <div id="slide2">
+        <ul>
+        <li><img src="img/jeru1.png" alt=""></a></li>
+        <li><img src="img/jeru2.png" alt=""></a></li>
+        </ul>
+    </div>
+<h2 class="syoukai">カラージェリー</h2>
+<p class="syoukai">無脊椎動物</p>
+
+<p class="takisuto">カラフルな色彩が特徴のクラゲです。<br>一部は発光する能力があります。<br>色鮮やかな姿が幻想的な雰囲気を楽しめるのが魅力です。</p>
+</div>
+
+<div class="next">
+    
+    <p class="taitor3">more</p>
+    <ul class=”idou”>
+      <li><a href="aquariumu3.html"><img src="img/icon2.png" alt=””></a></li>
+      <li><a href="aquariumu1.html"><img src="img/icon3.png" alt=””></a></li>
+      </ul>
+    </div>
+
+
+</main>
+
+<!-- フッター -->
+<footer class="footer">
+  <div class="footer-menu">
+    <ul class="footer-list">
+      <li><a href="#">会社概要</a></li>
+      <li><a href="#">採用情報</a></li>
+      <li><a href="#">動物取扱業に関する表示</a></li>
+      <li><a href="contact.html">お問い合わせ</a></li>
+    </ul>
+  </div>
+
+  <p class="copyright">&copy; Aquaris Yokohama</p>
+
+</footer>
+
+</body>
+</html>

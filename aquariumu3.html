@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>深海の発見</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js" integrity="sha256-/JqT3SQfawRcv/BIHPThkBvs0OEvtFFmqPF/lYI/Cxo=" crossorigin="anonymous"></script>
+
+  <script>
+   $(function() {
+            (function($) {
+    $(function () {
+      $('#nav-toggle').on('click', function() {
+        $('body').toggleClass('open');
+      });
+    });
+})(jQuery);
+
+$('#gloval-nav a[href]').on('click', function(event) {
+    $('#nav-toggle').trigger('click');
+});
+
+var showTop = 100;
+
+	$('body').append('<a href="javascript:void(0);" id="fixedTop">▲</a>');
+	var fixedTop = $('#fixedTop');
+	fixedTop.on('click',function(){
+		$('html,body').animate({scrollTop:'0'},500);
+	});
+	var showTop = 100;
+
+	$('body').append('<a href="javascript:void(0);" id="fixedTop">▲</a>');
+	var fixedTop = $('#fixedTop');
+	fixedTop.on('click',function(){
+		$('html,body').animate({scrollTop:'0'},500);
+	});
+  
+	$(window).on('load scroll resize',function(){
+		if($(window).scrollTop() >= showTop){
+			fixedTop.fadeIn('normal');
+		} else if($(window).scrollTop() < showTop){
+			fixedTop.fadeOut('normal');
+		}
+	});
+
+    var $width =690; // 横幅
+var $height =500; // 高さ
+var $interval = 4000; // 切り替わりの間隔（ミリ秒）
+var $fade_speed = 1000; // フェード処理の早さ（ミリ秒）
+$("#slide1 ul li").css({"position":"relative","overflow":"hidden","width":$width,"height":$height});
+$("#slide1 ul li").hide().css({"position":"absolute","top":0,"left":0});
+$("#slide1 ul li:first").addClass("active").show();
+setInterval(function(){
+var $active = $("#slide1 ul li.active");
+var $next = $active.next("li").length?$active.next("li"):$("#slide1 ul li:first");
+$active.fadeOut($fade_speed).removeClass("active");
+$next.fadeIn($fade_speed).addClass("active");
+},$interval);
+
+var $width =690; // 横幅
+var $height =500; // 高さ
+var $interval = 4000; // 切り替わりの間隔（ミリ秒）
+var $fade_speed = 1000; // フェード処理の早さ（ミリ秒）
+$("#slide2 ul li").css({"position":"relative","overflow":"hidden","width":$width,"height":$height});
+$("#slide2 ul li").hide().css({"position":"absolute","top":0,"left":0});
+$("#slide2 ul li:first").addClass("active").show();
+setInterval(function(){
+var $active = $("#slide2 ul li.active");
+var $next = $active.next("li").length?$active.next("li"):$("#slide2 ul li:first");
+$active.fadeOut($fade_speed).removeClass("active");
+$next.fadeIn($fade_speed).addClass("active");
+},$interval);
+
+});
+
+  </script>
+  <div class="bg_pattern Diagonal_v2"></div>
+
+</head>
+<body id="top">
+<!-- ヘッダー -->
+<header>
+  <div class="rogo">
+  <a href="index.html">Aquaris Yokohama</a>
+  </div>
+  
+    <div id="nav-toggle">
+      <div>
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+    </div>
+      
+    <!-- ハンバーガー -->
+    <div id="gloval-nav">
+      <nav>
+        <ul>
+          <li><a href="index.html">HOME</a></li>
+          <li><a href="index.html#con1">PICK UP</a></li>
+          <li><a href="index.html#con2">AQUARIUM</a></li>
+          <li><a href="index.html#con3">ABOUT</a></li>
+          <li><a href="contact.html">CONTACT</a></li>
+        </ul>
+      </nav>
+    </div>
+</header>
+
+<main>
+
+<h1 class="haken">深海の発見</h1>
+<p class="haken">2階エリア</p>
+<div class="mizu">
+    <div id="slide1">
+        <ul>
+        <li><img src="img/menn1.png" alt=""></a></li>
+        <li><img src="img/menn2.png" alt=""></a></li>
+        </ul>
+    </div>
+<h2 class="syoukai">メンダコ</h2>
+<p class="syoukai">軟体動物</p>
+
+<p class="takisuto">深海に生息するタコの一種で、丸い体と大きな目が特徴です。<br>主に深海の暗い場所で生活しています。<br>泳ぐ際には、足を使って浮遊します。</p>
+</div>
+
+<div class="jell">
+    <div id="slide2">
+        <ul>
+        <li><img src="img/sira1.png" alt=""></a></li>
+        <li><img src="img/sira2.png" alt=""></a></li>
+        </ul>
+    </div>
+<h2 class="syoukai">シーラカンス</h2>
+<p class="syoukai">総鰭類</p>
+
+<p class="takisuto">約4億年前から存在して「生きた化石」と呼ばれる魚です。<br>深海に生息し、特徴的なひれと肉質の骨を持っています。<br>なぜかアクアリス横浜では現在も生きています。</p>
+</div>
+
+<div class="next">
+    
+    <p class="taitor3">more</p>
+    <ul class=”idou”>
+      <li><a href="aquariumu2.html"><img src="img/icon1.png" alt=””></a></li>
+      <li><a href="aquariumu1.html"><img src="img/icon3.png" alt=””></a></li>
+      </ul>
+    </div>
+
+
+</main>
+
+<!-- フッター -->
+<footer class="footer">
+  <div class="footer-menu">
+    <ul class="footer-list">
+      <li><a href="#">会社概要</a></li>
+      <li><a href="#">採用情報</a></li>
+      <li><a href="#">動物取扱業に関する表示</a></li>
+      <li><a href="contact.html">お問い合わせ</a></li>
+    </ul>
+  </div>
+
+  <p class="copyright">&copy; Aquaris Yokohama</p>
+
+</footer>
+
+</body>
+</html>
